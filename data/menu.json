@@ -1,0 +1,235 @@
+{
+  "sections": [
+    {
+      "id": "brunch",
+      "title": "Brunch",
+      "note": "Mon to Fri until 1pm. Sat and Sun until 3pm.",
+      "items": [
+        { "name": "Breakfast Platter", "price": "23", "description": "Two sunny side eggs, two pieces crispy bacon, banger sausage, crispy potato, green salad, butter, house made berry jam and focaccia." },
+        { "name": "Egg Benedict", "price": "23", "description": "Two poached eggs, ham, spinach on toasted focaccia, served with crispy potato and green salad." },
+        { "name": "Salmon Avocado Toast", "price": "25", "description": "Three scrambled eggs, smoked salmon on toasted focaccia, served with crispy potato, avocado slices and green salad." },
+        { "name": "Ham and Cheese Omelette", "price": "23", "description": "Three eggs omelette with ham and smoked white cheddar, served with crispy potato, green salad and focaccia." },
+        { "name": "Shakchuka Egg", "price": "25", "description": "Three over easy eggs and Turkish salami on romesco sauce and yoghurt dill sauce, with cucumber dill salad and focaccia." },
+        { "name": "Loaf Breakfast Bowl", "price": "25", "description": "Sunny side egg, kale and quinoa salad, grilled halloumi cheese, baked honey sweet potato, avocado, strawberry and focaccia." },
+        { "name": "Loaf Toast", "price": "25", "description": "Smashed avocado, over easy egg and arugula salad on French toast. Or sweet ricotta cheese, berry jam, strawberry and pistachio." },
+        { "name": "Tiramisu French Toast", "price": "17", "description": "French toast with mascarpone cream, coffee sauce and berries." }
+      ],
+      "extras": {
+        "title": "Add ons and extras for breakfast plates",
+        "subtitle": "(not for self serving)",
+        "items": [
+          { "name": "Pork sausage (1 pc)", "price": "2" },
+          { "name": "Crispy bacon (2 strips)", "price": "3" },
+          { "name": "Extra egg", "price": "2" },
+          { "name": "Hollandaise sauce", "price": "1" },
+          { "name": "House made berry jam", "price": "1" },
+          { "name": "Butter", "price": "1" },
+          { "name": "Nutella", "price": "1" },
+          { "name": "Maple syrup", "price": "1" }
+        ]
+      }
+    },
+    {
+      "id": "focaccia",
+      "title": "Focaccia Sandwich",
+      "note": "Available until 5pm. All paninis served with a side of fries, house salad or small soup.",
+      "items": [
+        { "name": "Caprese Sandwich", "price": "26", "description": "Pesto sauce, Italian salsa, tomato, fior di latte cheese, arugula and extra virgin olive oil." },
+        { "name": "Eggplant Caponata Sandwich", "price": "28", "description": "Pesto sauce, creamy ricotta, eggplant caponata, arugula and extra virgin olive oil." },
+        { "name": "Italian Deli and Cheese Sandwich", "price": "28", "description": "Pesto sauce, creamy ricotta, fior di latte cheese, prosciutto crudo, genoa salami, mortadella, arugula and extra virgin olive oil." },
+        { "name": "Grilled Chicken Pesto Sandwich", "price": "28", "description": "Pesto sauce, grilled marinated chicken breast, smoked white cheddar cheese, arugula and extra virgin olive oil." },
+        { "name": "Crunchy Chicken Romesco Sandwich", "price": "28", "description": "Romesco sauce, deep fried crunchy chicken breast, arugula mixed with ranch sauce, and extra virgin olive oil." },
+        { "name": "Melt Tuna Avo Sandwich", "price": "28", "description": "Tuna mix, smoked white cheddar cheese, smashed avocado, arugula and extra virgin olive oil." },
+        { "name": "Soup of the Day", "price": "15", "description": "Served with focaccia." }
+      ],
+      "extras": {
+        "title": "Sides and extras",
+        "items": [
+          { "name": "Small soup", "price": "8" },
+          { "name": "Side fries", "price": "5" },
+          { "name": "Side house salad", "price": "6" },
+          { "name": "Side caesar salad", "price": "6" }
+        ]
+      }
+    },
+    {
+      "id": "pizza",
+      "title": "Pizza",
+      "intro": "Contemporary Neapolitan. Fermented for seventy-two hours, high hydration, easy on the stomach, tall airy crust.",
+      "items": [
+        { "name": "Margherita", "price": "26", "description": "San Marzano tomato sauce, fior di latte, fresh basil, parmigiano reggiano and extra virgin olive oil." },
+        { "name": "Pepperoni Pizza", "price": "28", "description": "San Marzano tomato sauce, fior di latte and pepperoni." },
+        { "name": "Prosciutto and Arugula Pizza", "price": "32", "description": "San Marzano tomato sauce, fior di latte, San Daniele prosciutto crudo, arugula, cherry tomato and shaved grana padano." },
+        { "name": "Mortadella Pizza", "price": "32", "description": "Fior di latte, creamy ricotta sauce, mortadella, stracciatella, pesto, arugula, pistachio and glaze balsamic." },
+        { "name": "Garden Vegetable Pizza", "price": "30", "description": "Pesto sauce, fior di latte, smoked bell pepper, mushroom, red onion, grilled veggies (eggplant, zucchini and cauliflower) and arugula." },
+        { "name": "Chicken Ranch Mushroom Pizza", "price": "30", "description": "Truffle creamy sauce, fior di latte, grilled chicken, mushroom, ranch dressing and arugula." },
+        { "name": "Goat Cheese Pizza", "price": "30", "description": "Goat cheese, fior di latte, caramelized onion, baked honey sweet potato, walnuts and glaze balsamic." },
+        { "name": "Italian Sausage Pizza", "price": "32", "description": "San Marzano tomato sauce, fior di latte, smoked Italian sausage, pepperoni, red bell pepper, mushroom, chopped parsley and creamy ricotta sauce on top." }
+      ],
+      "extras": {
+        "title": "Add ons and notes",
+        "items": [
+          { "name": "Cheese", "price": "2" },
+          { "name": "Salami", "price": "2" },
+          { "name": "Vegetables", "price": "2" },
+          { "name": "Anchovy", "price": "2" },
+          { "name": "Stracciatella cheese", "price": "4" }
+        ],
+        "footnotes": [
+          "Gluten-free option with cauliflower pizza base.",
+          "Vegan option with vegan shredded mozzarella.",
+          "Kindly decline half-and-half pizza."
+        ]
+      }
+    },
+    {
+      "id": "appetizer",
+      "title": "Appetizer",
+      "items": [
+        { "name": "Triple Focaccia Bruschetta", "price": "23", "tags": ["VEG", "VGO"], "description": "House baked focaccia served with three sides: marinated tomato mix, eggplant caponata and marinated artichoke mix." },
+        { "name": "Sicilian Arancini", "price": "19", "tags": ["VEG", "GFO"], "description": "Four arancini with spinach and mozzarella filling, served with marinara and parmesan." },
+        { "name": "Italian Meatball", "price": "21", "description": "Four classic Italian meatballs on romesco sauce, topped with ricotta, parmesan and served with focaccia." },
+        { "name": "Grilled Cauliflower Steak", "price": "19", "tags": ["VEG", "GF", "DFO"], "description": "Grilled cauliflower served with Italian salsa and yoghurt tahini sauce." },
+        { "name": "Burrata Starter", "price": "25", "tags": ["VEG", "GFO"], "description": "Burrata cheese poach served on Italian salsa with focaccia." },
+        { "name": "Fried Butterfly Shrimps", "price": "25", "description": "Five crunchy tiger shrimps served with sriracha mayo and lemon wedge." },
+        { "name": "Fritti di Calamari", "price": "25", "description": "Crispy squid rings deep fried with zucchini and eggplant slices, served with tartar sauce and lemon wedge." },
+        { "name": "Black Mussel and Truffle Fries", "price": "27", "tags": ["GFO"], "description": "Mussel cooked in lemon dill white wine sauce, served with truffle fries." }
+      ]
+    },
+    {
+      "id": "salad",
+      "title": "Salad",
+      "items": [
+        { "name": "Classic Caesar Salad", "price": "23", "tags": ["GFO"], "description": "Baby romaine, house caesar dressing, focaccia crumble, parmesan and grana padano." },
+        { "name": "Fried Goat Cheese Arugula Salad", "price": "25", "description": "Fried goat cheese balls, baby arugula, pomegranate, artichoke, cherry tomato, pistachio with lemon and extra virgin olive oil." },
+        { "name": "Beetroot Feta Cheese Salad", "price": "25", "description": "Red beetroot, cucumber, cherry tomato, fennel, mint, dill, fresh orange, feta, arugula, kalamata olives, walnut in yogurt dill dressing." },
+        { "name": "Quinoa Kale Salad", "price": "25", "description": "Quinoa, mint, cucumber, cherry tomato, red bell pepper, radish, sweet potato and kale, with lemon and extra virgin olive oil, served on herb tahini dressing." },
+        { "name": "Octopus Salad", "price": "27", "description": "Octopus, baby potato, cherry tomato, radish, mixed lettuce, onion, olives, capers, smoked red bell pepper, dill and parsley in lemon vinaigrette." }
+      ],
+      "extras": {
+        "title": "Add a protein",
+        "items": [
+          { "name": "Chicken breast", "price": "5" },
+          { "name": "Fried hand breaded chicken cutlet", "price": "6" },
+          { "name": "Grilled baby shrimp", "price": "6" },
+          { "name": "Grilled tofu", "price": "4" }
+        ]
+      }
+    },
+    {
+      "id": "pasta",
+      "title": "Pasta",
+      "intro": "Fresh pasta, considered sauces, extra virgin olive oil.",
+      "items": [
+        { "name": "Spaghetti Meatball", "price": "25", "description": "Spaghetti with ground angus beef meatballs in marinara and parmesan." },
+        { "name": "Chicken Alfredo Pasta", "price": "25", "description": "Fresh pasta, grilled marinated chicken breast, mushroom in creamy alfredo and parmesan." },
+        { "name": "Shrimp Alfredo", "price": "28", "description": "" },
+        { "name": "Mushroom Alfredo", "price": "18", "description": "" },
+        { "name": "Creamy Tuscany Sausage and Spinach Gnocchi", "price": "25", "description": "Gnocchi with Italian sausage and spinach in creamy marinara and parmesan." },
+        { "name": "Rigatoni Burrata Pesto Pasta", "price": "25", "tags": ["VEG"], "description": "Rigatoni in creamy pesto sauce, served with burrata and parmesan." },
+        { "name": "Creamy Saffron Burrata Pasta", "price": "25", "tags": ["VEG"], "description": "Fresh pasta in creamy saffron sauce, served with deep fried zucchini and burrata." },
+        { "name": "Lobster Ravioli", "price": "28", "description": "In creamy lobster bisque sauce and parsley." },
+        { "name": "Seafood Linguine", "price": "30", "description": "Linguine with shrimp, clam, black mussel, squid rings, cherry tomato and parsley." },
+        { "name": "Loaf Lasagna", "price": "33", "description": "Lasagna of fresh pasta sheets, beef ragù, béchamel, mozzarella and parmesan. Served with house salad." }
+      ],
+      "extras": {
+        "title": "Sides and proteins",
+        "items": [
+          { "name": "Garden salad", "price": "8" },
+          { "name": "Caesar salad", "price": "8" },
+          { "name": "Chicken breast", "price": "5" },
+          { "name": "Fried hand breaded chicken cutlet", "price": "6" },
+          { "name": "Grilled baby shrimp", "price": "6" },
+          { "name": "Grilled tofu", "price": "4" }
+        ]
+      }
+    },
+    {
+      "id": "main",
+      "title": "Main",
+      "items": [
+        { "name": "Crispy Chicken Roulette", "price": "30", "description": "Chicken breast stuffed with spinach, mushroom and mozzarella, rolled and fried. Served with mashed potatoes and francesco sauce." },
+        { "name": "Slow Roasted Chicken", "price": "35", "description": "Half roasted chicken with quinoa vegetable sautée and chicken gravy." },
+        { "name": "Grilled Seabass", "price": "40", "description": "Grilled branzino fillets, hand cut chunky fries, baby arugula salad and piccolo (smoked red bell pepper) sauce." },
+        { "name": "Seared Beef Short Ribs", "price": "40", "description": "Slow braised beef ribs on creamy mascarpone polenta with caramelized baby carrot." }
+      ]
+    },
+    {
+      "id": "dessert",
+      "title": "Dessert",
+      "items": [
+        { "name": "Sorbet or Ice Cream Cup", "price": "7", "description": "Ask your server about seasonal flavors." },
+        { "name": "Tiramisu Affogato", "price": "12", "description": "Two scoops of vanilla ice cream, mascarpone cream, savoiardi biscuits and espresso." },
+        { "name": "Classic Tiramisu", "price": "14", "description": "" }
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": "Coffee and Tea",
+      "subsections": [
+        {
+          "title": "Coffee",
+          "note": "Double shot, 12oz.",
+          "items": [
+            { "name": "Drip Coffee", "price": "4", "description": "One free refill." },
+            { "name": "Americano", "price": "4" },
+            { "name": "Cappuccino", "price": "5" },
+            { "name": "Flat White", "price": "5" },
+            { "name": "Latte", "price": "5" },
+            { "name": "Mocha", "price": "6" },
+            { "name": "Caramel Macchiato", "price": "6" },
+            { "name": "Espresso", "price": "3" }
+          ]
+        },
+        {
+          "title": "Hot Drinks",
+          "items": [
+            { "name": "Chai Latte", "price": "5" },
+            { "name": "Dirty Chai Latte", "price": "6" },
+            { "name": "Matcha Latte", "price": "7" },
+            { "name": "London Fog", "price": "6", "description": "Earl grey, vanilla and lavender syrup with steamed milk." },
+            { "name": "Hot Chocolate", "price": "7", "description": "Topped with whipped cream and chocolate nibs." }
+          ]
+        },
+        {
+          "title": "Iced Coffee",
+          "items": [
+            { "name": "Iced Americano", "price": "4" },
+            { "name": "Iced Latte", "price": "5" },
+            { "name": "Iced Mocha", "price": "6" },
+            { "name": "Iced Caramel Macchiato", "price": "6" }
+          ]
+        },
+        {
+          "title": "Tea (Te Monde)",
+          "price": "5",
+          "items": [
+            { "name": "English Breakfast" },
+            { "name": "Rooibos" },
+            { "name": "Earl Grey" },
+            { "name": "Green Tea" },
+            { "name": "Organic Jasmine" },
+            { "name": "Chamomile" },
+            { "name": "Moroccan Mint" },
+            { "name": "Berries Blast" },
+            { "name": "Quietly Herb" }
+          ]
+        }
+      ],
+      "extras": {
+        "title": "Milk and syrup",
+        "items": [
+          { "name": "Vegan milk options", "description": "Oat, almond." },
+          { "name": "Syrups", "description": "Hazelnut, vanilla, pistachio, caramel." }
+        ]
+      }
+    }
+  ],
+  "tagLegend": {
+    "VEG": "Vegetarian",
+    "VGO": "Vegan option",
+    "GF": "Gluten free",
+    "GFO": "Gluten free option",
+    "DFO": "Dairy free option"
+  }
+}
